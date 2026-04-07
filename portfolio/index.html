@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mudupu Manivardhan Reddy | Portfolio</title>
+    <meta name="description" content="Portfolio of Mudupu Manivardhan Reddy - Cybersecurity Enthusiast and Developer.">
+    <!-- Google Fonts: Outfit + Bebas Neue for Netflix feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Bebas+Neue&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Particle Canvas Background -->
+    <canvas id="particleCanvas"
+        style="position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;pointer-events:none;"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Mani<span> Reddy</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Let's Connect</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://drive.google.com/uc?export=download&id=17r97dBgfm7GT1wBpIr7UWq9mxoNcusnk" target="_blank" class="btn btn-nav-resume" aria-label="Download Resume">
+                    <i class="fas fa-download"></i> Download Resume
+                </a>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero section" style="padding-top: 8rem; display: block; min-height: auto;">
+        <!-- Marquee Text Layout -->
+        <div class="marquee-container fade-in-up">
+            <div class="marquee-content">
+                <span class="marquee-text outline">HELLO, I'M MANI AND I BUILD SECURE SYSTEMS!</span>
+                <span class="marquee-text">HELLO, I'M MANI AND I BUILD SECURE SYSTEMS!</span>
+                <span class="marquee-text outline">HELLO, I'M MANI AND I BUILD SECURE SYSTEMS!</span>
+            </div>
+        </div>
+
+        <div class="container hero-container" style="margin-top: 4rem;">
+            <div class="hero-content fade-in-up">
+                <h3 class="greeting">Hello, I'm</h3>
+                <h1 class="name">Mudupu Manivardhan Reddy</h1>
+                <h2 class="title">I'm a <span id="typed-text"></span><span class="cursor">|</span></h2>
+                <p class="description">
+                    Passionate about creating secure, high-performance systems and dynamic web platforms.
+                    Merging cybersecurity expertise with robust software engineering to build the future of tech.
+                </p>
+                <div class="hero-buttons">
+                    <button id="viewResumeBtn" class="btn btn-primary" aria-label="View Resume"><i
+                            class="fas fa-file-alt"></i> View Resume</button>
+                    <a href="#projects" class="btn btn-outline" aria-label="View Projects">View Work</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/manireddy45" target="_blank" aria-label="Github"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/manireddy2005/" target="_blank" aria-label="LinkedIn"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:vardhanreddy738@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-image fade-in-up delay-2">
+                <div class="image-wrapper image-box">
+                    <img src="profile.jpeg" alt="Mudupu Manivardhan Reddy">
+                    <div class="glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">ABOUT ME</h2>
+            <div class="about-card card-elevated fade-in-up">
+                <div class="about-grid">
+                    <div class="about-left">
+                        <div class="about-quote">
+                            <i class="fas fa-terminal"></i>
+                            <p>"Securing the digital frontier, one line of code at a time."</p>
+                        </div>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-num">2+</span>
+                                <span class="stat-label">Years of Coding</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-right">
+                        <p class="about-text">
+                            I am a Cybersecurity enthusiast and Full-Stack Developer currently pursuing my B.Tech in
+                            Computer Science at Lovely Professional University. My journey started with a fascination
+                            for how systems work—and more importantly, how to keep them safe.
+                        </p>
+                        <p class="about-text">
+                            I specialize in building secure web applications using React.js and Python, while
+                            simultaneously diving deep into offensive and defensive security. Whether it's detecting
+                            phishing attempts with AI or optimizing UI performance, I approach every challenge with a
+                            focus on <strong>security, speed, and sleek design</strong>.
+                        </p>
+                        <div class="about-topics">
+                            <span class="topic-tag"><i class="fas fa-check"></i> Web Security</span>
+                            <span class="topic-tag"><i class="fas fa-check"></i> Penetration Testing</span>
+                            <span class="topic-tag"><i class="fas fa-check"></i> AI Integration</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">SKILLS</h2>
+            <div class="skills-grid">
+                <!-- Languages -->
+                <div class="skill-card fade-in-up delay-1">
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3>Languages</h3>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Bash</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">C</span>
+                    </div>
+                </div>
+                <!-- Frameworks & web -->
+                <div class="skill-card fade-in-up delay-2">
+                    <div class="skill-icon"><i class="fas fa-layer-group"></i></div>
+                    <h3>Web & Frameworks</h3>
+                    <div class="tags">
+                        <span class="tag">React.js</span>
+                        <span class="tag">HTML/CSS</span>
+                        <span class="tag">Bootstrap</span>
+                        <span class="tag">Flask/Django</span>
+                        <span class="tag">.NET Framework</span>
+                        <span class="tag">PHP / CodeIgniter</span>
+                    </div>
+                </div>
+                <!-- Cyber/Tools -->
+                <div class="skill-card fade-in-up delay-3">
+                    <div class="skill-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Cybersecurity & Tools</h3>
+                    <div class="tags">
+                        <span class="tag">Wireshark</span>
+                        <span class="tag">Nmap</span>
+                        <span class="tag">Metasploit</span>
+                        <span class="tag">Kali Linux</span>
+                        <span class="tag">Parrot OS</span>
+                        <span class="tag">Volatility</span>
+                        <span class="tag">John the Ripper</span>
+                        <span class="tag">Hashcat</span>
+                        <span class="tag">FTK Imager</span>
+                    </div>
+                </div>
+                <!-- Soft Skills -->
+                <div class="skill-card fade-in-up delay-4">
+                    <div class="skill-icon"><i class="fas fa-users"></i></div>
+                    <h3>Soft Skills</h3>
+                    <div class="tags">
+                        <span class="tag">Problem-Solving</span>
+                        <span class="tag">Team Player</span>
+                        <span class="tag">Adaptability</span>
+                        <span class="tag">Creativity</span>
+                        <span class="tag">Empathy</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">EXPERIENCE</h2>
+            <div class="timeline">
+                <div class="timeline-item fade-in-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card-glass cert-card exp-card"
+                        data-cert-src="internsveda_certificate.pdf"
+                        data-cert-title="Cybersecurity Training Intern - InternsVeda"
+                        data-cert-icon="fas fa-briefcase"
+                        data-cert-type="experience">
+
+                        <!-- Banner Image -->
+                        <div class="exp-banner">
+                            <img src="internsveda_banner.png" alt="InternsVeda Cybersecurity Internship">
+                            <div class="exp-banner-overlay">
+                                <div class="exp-company-badge">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                            </div>
+                            <div class="cert-click-hint exp-click-hint">
+                                <i class="fas fa-eye"></i> View Certificate
+                            </div>
+                        </div>
+
+                        <!-- Card Body -->
+                        <div class="exp-body">
+                            <div class="exp-header-row">
+                                <div class="exp-icon-wrap">
+                                    <i class="fas fa-briefcase"></i>
+                                </div>
+                                <div class="exp-title-group">
+                                    <h3>Cybersecurity Training Intern</h3>
+                                    <span class="exp-company-name">
+                                        <i class="fas fa-building"></i> InternsVeda
+                                    </span>
+                                </div>
+                                <span class="date">July 2025</span>
+                            </div>
+
+                            <p class="exp-desc">Completed comprehensive cybersecurity training covering network
+                                security fundamentals, vulnerability assessment, and secure application development.
+                                Gained hands-on experience with backend security concepts, authentication flows,
+                                and safe API practices.</p>
+
+                            <div class="tech-stack">
+                                <span>Linux</span>
+                                <span>.NET</span>
+                                <span>Nmap</span>
+                                <span>Wireshark</span>
+                                <span>Python</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">PROJECTS</h2>
+            <div class="projects-grid">
+                <!-- PhishGuard -->
+                <div class="project-card card-glass fade-in-up delay-1">
+                    <div class="project-image">
+                        <img src="project_phishguard_1774790830630.png" alt="PhishGuard Dashboard">
+                        <div class="project-overlay">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3><i class="fas fa-fish"></i> <a
+                                    href="https://github.com/manireddy45/-PhishGuard-Phishing-Detection-Awareness-Platform"
+                                    target="_blank" style="color: inherit; text-decoration: none; transition: 0.3s;"
+                                    onmouseover="this.style.color='var(--primary)'"
+                                    onmouseout="this.style.color='inherit'">PhishGuard <i
+                                        class="fas fa-external-link-alt"
+                                        style="font-size: 0.7em; margin-left: 8px; color: var(--primary);"></i></a></h3>
+                            <span class="project-date">July 2025</span>
+                        </div>
+                        <p class="project-subtitle">Phishing Detection & Awareness Platform</p>
+                        <p class="project-desc">
+                            Developed a platform aimed at identifying, analyzing, and reporting phishing attempts.
+                            Designed a responsive front-end and implemented a Python backend to classify suspicious URLs
+                            and emails. Integrated MySQL for secure indicators logging.
+                        </p>
+                        <div class="tech-stack">
+                            <span>React.js</span>
+                            <span>Python (Flask)</span>
+                            <span>PHP</span>
+                            <span>CodeIgniter</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AgriGlance -->
+                <div class="project-card card-glass fade-in-up delay-2">
+                    <div class="project-image">
+                        <img src="project_agriglance_1774790902533.png" alt="AgriGlance Dashboard">
+                        <div class="project-overlay">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3><i class="fas fa-leaf"></i> <a
+                                    href="https://github.com/manireddy45/-AgriGlance-AI-Crop-Estimation-Monitoring-System"
+                                    target="_blank" style="color: inherit; text-decoration: none; transition: 0.3s;"
+                                    onmouseover="this.style.color='var(--primary)'"
+                                    onmouseout="this.style.color='inherit'">AgriGlance <i
+                                        class="fas fa-external-link-alt"
+                                        style="font-size: 0.7em; margin-left: 8px; color: var(--primary);"></i></a></h3>
+                            <span class="project-date">April 2025</span>
+                        </div>
+                        <p class="project-subtitle">AI Crop Estimation & Monitoring System</p>
+                        <p class="project-desc">
+                            Built Smart Crop Monitoring dashboards reducing navigation by 40%. Implemented an optimized
+                            icon-driven UI that decreased load times to 0.9s and increased interaction accuracy.
+                            Collaborated to integrate an AI-powered assistant resolving 70% of user queries.
+                        </p>
+                        <div class="tech-stack">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>AI Integration</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Achievements Section -->
+    <section id="certifications" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">CERTIFICATIONS & ACHIEVEMENTS</h2>
+            <div class="skills-grid">
+                <!-- Certifications -->
+                <div class="skill-card fade-in-up delay-1 cert-card" data-cert-src="generative_ai_certificate.pdf"
+                    data-cert-title="Master Generative AI Tools" data-cert-icon="fas fa-certificate">
+                    <div class="skill-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Master Generative AI Tools</h3>
+                    <p class="project-subtitle">Udemy - Aug 2025</p>
+                </div>
+                <div class="skill-card fade-in-up delay-2 cert-card" data-cert-src="nptel_osint_certificate.pdf"
+                    data-cert-title="Privacy and Security in Social Media" data-cert-icon="fas fa-shield-alt">
+                    <div class="skill-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Privacy and Security in Social Media</h3>
+                    <p class="project-subtitle">NPTEL - Apr 2025</p>
+                </div>
+                <div class="skill-card fade-in-up delay-3 cert-card" data-cert-src="networking_certificate.pdf"
+                    data-cert-title="The Bits and Bytes of Networking" data-cert-icon="fas fa-network-wired">
+                    <div class="skill-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3>The Bits and Bytes of Networking</h3>
+                    <p class="project-subtitle">Sep 2024</p>
+                </div>
+                <div class="skill-card fade-in-up delay-4 cert-card" data-cert-src="hardware_os_certificate.pdf"
+                    data-cert-title="Hardware and Operating Systems" data-cert-icon="fas fa-desktop">
+                    <div class="skill-icon"><i class="fas fa-desktop"></i></div>
+                    <h3>Hardware and Operating Systems</h3>
+                    <p class="project-subtitle">Oct 2024</p>
+                </div>
+                <div class="skill-card fade-in-up delay-5 cert-card" data-cert-src="blockchain_certificate.jpg"
+                    data-cert-title="BLOCKCHAIN Technology" data-cert-icon="fas fa-link">
+                    <div class="skill-icon"><i class="fas fa-link"></i></div>
+                    <h3>BLOCKCHAIN Technology</h3>
+                    <p class="project-subtitle">IIT Kanpur - Jan 2025</p>
+                </div>
+                <!-- Achievements -->
+                <div class="skill-card fade-in-up delay-6 cert-card" data-cert-src="hackathon_achievement.jpg"
+                    data-cert-title="Code-A-Hunt Hackathon Achievement" data-cert-icon="fas fa-trophy">
+                    <div class="skill-icon"><i class="fas fa-trophy"></i></div>
+                    <h3>Code-A-Hunt Hackathon</h3>
+                    <p class="project-subtitle">Qualified for 2nd round (Mar 2024)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Extracurricular Activities Section -->
+    <section id="extracurricular" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">EXTRACURRICULAR ACTIVITIES</h2>
+            <div class="skills-grid">
+                <div class="skill-card fade-in-up delay-1">
+                    <div class="skill-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Volunteer - Blood Donation Camp</h3>
+                    <p class="project-subtitle">Support & Assistance (Jul 2024)</p>
+                </div>
+                <div class="skill-card fade-in-up delay-2">
+                    <div class="skill-icon"><i class="fas fa-running"></i></div>
+                    <h3>Marathon Runner</h3>
+                    <p class="project-subtitle">Finisher & Participant</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">EDUCATION</h2>
+            <div class="timeline">
+                <!-- B.Tech -->
+                <div class="timeline-item fade-in-up delay-1">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card-glass">
+                        <div class="timeline-header">
+                            <div class="edu-title-group">
+                                <span class="edu-icon"><i class="fas fa-university"></i></span>
+                                <h3>B.Tech – Computer Science &amp; Engineering</h3>
+                            </div>
+                            <span class="edu-status pursuing"><i class="fas fa-spinner fa-spin"></i> Pursuing</span>
+                        </div>
+                        <div class="edu-meta">
+                            <h4 class="company"><i class="fas fa-map-marker-alt"></i> Lovely Professional University,
+                                Punjab</h4>
+                            <span class="date"><i class="fas fa-calendar-alt"></i> Aug 2023 – Present &nbsp;|&nbsp;
+                                CGPA: 5.35</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Intermediate -->
+                <div class="timeline-item fade-in-up delay-2">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card-glass">
+                        <div class="timeline-header">
+                            <div class="edu-title-group">
+                                <span class="edu-icon"><i class="fas fa-school"></i></span>
+                                <h3>Intermediate Education (MPC)</h3>
+                            </div>
+                            <span class="edu-status completed"><i class="fas fa-check-circle"></i> Completed</span>
+                        </div>
+                        <div class="edu-meta">
+                            <h4 class="company"><i class="fas fa-map-marker-alt"></i> Alphores Junior College,
+                                Karimnagar</h4>
+                            <span class="date"><i class="fas fa-calendar-alt"></i> Jun 2021 – Mar 2023 &nbsp;|&nbsp;
+                                94.2%</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 10th -->
+                <div class="timeline-item fade-in-up delay-3">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card-glass">
+                        <div class="timeline-header">
+                            <div class="edu-title-group">
+                                <span class="edu-icon"><i class="fas fa-book-open"></i></span>
+                                <h3>Secondary School (10th Grade)</h3>
+                            </div>
+                            <span class="edu-status completed"><i class="fas fa-check-circle"></i> Completed</span>
+                        </div>
+                        <div class="edu-meta">
+                            <h4 class="company"><i class="fas fa-map-marker-alt"></i> Brilliant Model High School,
+                                Dharmaram</h4>
+                            <span class="date"><i class="fas fa-calendar-alt"></i> Jun 2020 – Mar 2021 &nbsp;|&nbsp;
+                                100%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section" style="padding-top: 2rem; margin-bottom: 4rem;">
+        <div class="container">
+            <div class="contact-box card-glass fade-in-up"
+                style="max-width: 700px; margin: 0 auto; text-align: center; padding: 4rem 2rem;">
+                <h2 class="section-title" style="margin-bottom: 2rem;">LET'S CONNECT</h2>
+                <p style="color: var(--text-muted); margin-bottom: 3rem; font-size: 1.1rem; padding: 0 1rem;">
+                    My inbox is always open. Whether you have a question, an opportunity, or just want to connect, I'll
+                    try my best to get back to you!
+                </p>
+                <div
+                    style="display: flex; flex-direction: column; gap: 1.5rem; align-items: center; margin-bottom: 3rem;">
+                    <a href="mailto:vardhanreddy738@gmail.com" class="btn btn-primary"
+                        style="min-width: 250px; justify-content: center;"><i class="fas fa-envelope"></i>
+                        vardhanreddy738@gmail.com</a>
+                    <a href="tel:+917569028936" class="btn btn-outline"
+                        style="min-width: 250px; justify-content: center;"><i class="fas fa-phone-alt"></i> +91
+                        7569028936</a>
+                </div>
+                <div class="social-links" style="justify-content: center; gap: 2rem;">
+                    <a href="https://github.com/manireddy45" target="_blank" aria-label="Github"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/manireddy2005/" target="_blank" aria-label="LinkedIn"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:vardhanreddy738@gmail.com" aria-label="Send Email" title="Send me an email"><i
+                            class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p style="text-align:center;color:var(--text-dim);font-size:0.9rem;">
+                &copy; 2025 <span style="color:var(--netflix-red);font-weight:600;">Mudupu Manivardhan Reddy</span>. All
+                rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- ══ Resume Side Drawer ══ -->
+    <div id="resumeOverlay" class="resume-overlay"></div>
+    <div id="resumeDrawer" class="resume-drawer">
+        <!-- Drawer Header -->
+        <div class="drawer-header">
+            <div class="drawer-title">
+                <i class="fas fa-file-alt"></i>
+                <span>Resume &mdash; Mudupu Manivardhan Reddy</span>
+            </div>
+            <div class="drawer-actions">
+                <a href="https://drive.google.com/uc?export=download&id=17r97dBgfm7GT1wBpIr7UWq9mxoNcusnk" target="_blank" class="btn-drawer-dl" title="Download">
+                    <i class="fas fa-download"></i> Download
+                </a>
+                <button id="closeResumeDrawer" class="btn-drawer-close" title="Close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Drawer Body -->
+        <div class="drawer-body">
+            <!-- 1. Web-Native Resume (The Preview) -->
+            <div id="resumeContent" class="resume-preview-content">
+                <header class="resume-header">
+                    <h1>Mudupu Manivardhan Reddy</h1>
+                    <p class="resume-tagline">Cybersecurity Enthusiast | Frontend Developer</p>
+                    <div class="resume-contact-info">
+                        <span><i class="fas fa-envelope"></i> vardhanreddy738@gmail.com</span>
+                        <span><i class="fas fa-phone"></i> +91 7569028936</span>
+                        <span><i class="fab fa-linkedin"></i> /manireddy2005/</span>
+                        <span><i class="fab fa-github"></i> /manireddy45</span>
+                    </div>
+                </header>
+
+                <div class="resume-grid">
+                    <!-- Left Column -->
+                    <div class="resume-left">
+                        <section class="resume-section">
+                            <h4><i class="fas fa-graduation-cap"></i> EDUCATION</h4>
+                            <div class="resume-item">
+                                <strong>B.Tech in CSE</strong>
+                                <p>Lovely Professional University</p>
+                                <span class="resume-date">2023 — Present | CGPA: 5.35</span>
+                            </div>
+                            <div class="resume-item">
+                                <strong>Intermediate (MPC)</strong>
+                                <p>Alphores Junior College</p>
+                                <span class="resume-date">2021 — 2023 | 94.2%</span>
+                            </div>
+                        </section>
+
+                        <section class="resume-section">
+                            <h4><i class="fas fa-tools"></i> CORE SKILLS</h4>
+                            <div class="resume-skill-group">
+                                <h5>Languages</h5>
+                                <p>Python, JavaScript, Bash, SQL, C</p>
+                            </div>
+                            <div class="resume-skill-group">
+                                <h5>Web & Frameworks</h5>
+                                <p>React.js, Flask, Django, .NET, PHP</p>
+                            </div>
+                            <div class="resume-skill-group">
+                                <h5>Cybersecurity</h5>
+                                <p>Nmap, Wireshark, Metasploit, Kali Linux, OSINT</p>
+                            </div>
+                        </section>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="resume-right">
+                        <section class="resume-section">
+                            <h4><i class="fas fa-briefcase"></i> EXPERIENCE</h4>
+                            <div class="resume-item">
+                                <strong>Cybersecurity Training Intern</strong>
+                                <p>InternsVeda | July 2025</p>
+                                <ul>
+                                    <li>Vulnerability assessment & network security.</li>
+                                    <li>Secure API & application development.</li>
+                                </ul>
+                            </div>
+                        </section>
+
+                        <section class="resume-section">
+                            <h4><i class="fas fa-project-diagram"></i> KEY PROJECTS</h4>
+                            <div class="resume-item">
+                                <strong>PhishGuard</strong>
+                                <p>Phishing Detection Platform</p>
+                                <ul>
+                                    <li>URL classification using Python & Flask.</li>
+                                    <li>Responsive UI with indicator logging.</li>
+                                </ul>
+                            </div>
+                            <div class="resume-item">
+                                <strong>AgriGlance</strong>
+                                <p>AI Crop Monitoring System</p>
+                                <ul>
+                                    <li>Optimized UI reducing navigation by 40%.</li>
+                                    <li>Integrated AI assistant for user queries.</li>
+                                </ul>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Fallback (Hidden by default) -->
+            <div class="drawer-fallback" id="drawerFallback">
+                <i class="fas fa-file-alt"></i>
+                <h3>Resume Preview</h3>
+                <p>Preview mode updated. Use the scrollable view above.</p>
+                <a href="https://drive.google.com/uc?export=download&id=17r97dBgfm7GT1wBpIr7UWq9mxoNcusnk" target="_blank" class="btn btn-primary" style="margin-top:1rem;">
+                    <i class="fas fa-download"></i> Download Resume PDF
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ Certificate / Experience Side Panel (Right Drawer) ══ -->
+    <div id="certPanelOverlay" class="cert-panel-overlay"></div>
+    <div id="certSidePanel" class="cert-side-panel">
+        <!-- Panel Header -->
+        <div class="cert-panel-header">
+            <div class="cert-panel-title">
+                <i id="certPanelIcon" class="fas fa-certificate"></i>
+                <span id="certPanelTitleText">Certificate Viewer</span>
+            </div>
+            <div class="cert-panel-actions">
+                <a id="certPanelDownload" href="#" download class="btn-drawer-dl" title="Download">
+                    <i class="fas fa-download"></i> Download
+                </a>
+                <button id="closeCertPanel" class="btn-drawer-close" title="Close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Panel Body -->
+        <div class="cert-panel-body">
+            <!-- Loading Spinner -->
+            <div id="certPanelLoading" class="cert-panel-loading">
+                <div class="spinner"></div>
+                <p>Loading...</p>
+            </div>
+            <!-- Content Viewer -->
+            <div id="certPanelViewer" class="cert-panel-viewer"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

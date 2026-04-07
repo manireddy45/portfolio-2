@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume – Mudupu Manivardhan Reddy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --netflix-red: #E50914;
+            --accent: linear-gradient(135deg, #E50914, #ff3a45);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: #0a0a0a;
+            color: #f0f0f0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* Top bar */
+        .viewer-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.75rem 2rem;
+            background: rgba(10,10,10,0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(229,9,20,0.2);
+            flex-shrink: 0;
+            z-index: 10;
+        }
+        .viewer-logo {
+            font-size: 1.3rem;
+            font-weight: 800;
+            text-decoration: none;
+            color: #f0f0f0;
+            letter-spacing: -0.5px;
+        }
+        .viewer-logo span { color: var(--netflix-red); }
+
+        .viewer-title {
+            font-size: 0.95rem;
+            color: #9ca3af;
+            font-weight: 500;
+        }
+        .viewer-title strong { color: #f0f0f0; }
+
+        .viewer-actions {
+            display: flex;
+            gap: 0.75rem;
+            align-items: center;
+        }
+        .btn-viewer {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            font-family: inherit;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: none;
+        }
+        .btn-download {
+            background: var(--accent);
+            color: white;
+            box-shadow: 0 3px 14px rgba(229,9,20,0.35);
+        }
+        .btn-download:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 22px rgba(229,9,20,0.55);
+        }
+        .btn-back {
+            background: rgba(255,255,255,0.07);
+            color: #f0f0f0;
+            border: 1px solid rgba(255,255,255,0.15);
+        }
+        .btn-back:hover {
+            background: rgba(255,255,255,0.12);
+            transform: translateY(-2px);
+        }
+
+        /* Iframe container */
+        .resume-frame-container {
+            flex: 1;
+            position: relative;
+            background: #1a1a1a;
+        }
+        .resume-frame-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+
+        /* Fallback overlay */
+        .fallback {
+            display: none;
+            position: absolute;
+            inset: 0;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1.5rem;
+            text-align: center;
+            padding: 2rem;
+            background: #111;
+        }
+        .fallback.show { display: flex; }
+        .fallback i {
+            font-size: 4rem;
+            background: var(--accent);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .fallback h2 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+        .fallback p { color: #9ca3af; max-width: 420px; line-height: 1.7; }
+
+        @media (max-width: 600px) {
+            .viewer-title { display: none; }
+            .viewer-bar { padding: 0.75rem 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top bar -->
+    <div class="viewer-bar">
+        <a href="index.html" class="viewer-logo">Mani<span>Reddy</span></a>
+
+        <span class="viewer-title">
+            <strong>Mudupu Manivardhan Reddy</strong> &nbsp;·&nbsp; Resume
+        </span>
+
+        <div class="viewer-actions">
+            <a href="index.html" class="btn-viewer btn-back">
+                <i class="fas fa-arrow-left"></i> Back
+            </a>
+            <a href="https://drive.google.com/uc?export=download&id=17r97dBgfm7GT1wBpIr7UWq9mxoNcusnk" target="_blank" class="btn-viewer btn-download">
+                <i class="fas fa-download"></i> Download
+            </a>
+        </div>
+    </div>
+
+    <!-- Resume Viewer -->
+    <div class="resume-frame-container">
+        <!-- Google Drive PDF Embed -->
+        <iframe
+            id="resumeFrame"
+            src="https://drive.google.com/file/d/17r97dBgfm7GT1wBpIr7UWq9mxoNcusnk/preview"
+            title="Resume Viewer"
+            allow="autoplay"
+        ></iframe>
+
+        <!-- Fallback if iframe fails -->
+        <div class="fallback" id="fallback">
+            <i class="fas fa-file-alt"></i>
+            <h2>Preview not available locally</h2>
+            <p>
+                Resume preview requires an internet connection or a hosted URL.
+                Click <strong>Download</strong> to open the file, or convert your resume to <strong>PDF</strong> for inline browser viewing.
+            </p>
+            <a href="https://drive.google.com/uc?export=download&id=17r97dBgfm7GT1wBpIr7UWq9mxoNcusnk" target="_blank" class="btn-viewer btn-download" style="margin-top:0.5rem;">
+                <i class="fas fa-download"></i> Download Resume
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Google Drive embed works everywhere — no fallback needed
+    </script>
+</body>
+</html>
